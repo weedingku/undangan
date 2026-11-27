@@ -1,15 +1,30 @@
 :root {
-    --primary-font-color: '#212529';
-    --bg-color: #f8f9fa;
+    --primary-font-color: #3b2d35;
+    --text-muted: #735965;
+    
+    /* Palette Pink & Rose Gold Mewah */
+    --bg-color: #fffafb;
+    --bg-gradient: linear-gradient(135deg, #fff2f5 0%, #fae1e8 50%, #fff7f9 100%);
+    --bg-card: rgba(255, 255, 255, 0.85);
+    
+    --rose-gold: #c68b7b;
+    --rose-gold-dark: #a26b5d;
+    --rose-gold-glow: rgba(198, 139, 123, 0.25);
+    --gold-accent: #d4af37;
+    --pink-subtle: #fbe6ec;
+    --pink-dark: #6e2d42;
 
     --fontSize-heading-lg: 3rem;
     --fontSize-heading-base: 2.8rem;
     --fontSize-text-base: 1rem;
 
-    --sacramento: Sacramento, cursive;
+    --sacramento: 'Great Vibes', 'Sacramento', cursive;
+    --cinzel: 'Cinzel', serif;
     --arabic: 'Noto Naskh Arabic', serif;
 
-    --shadow-md: 0 0 10px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 10px 25px rgba(198, 139, 123, 0.2);
+    --shadow-luxury: 0 12px 30px rgba(110, 45, 66, 0.08), 0 2px 8px rgba(0, 0, 0, 0.03);
+    --border-luxury: 1px solid rgba(198, 139, 123, 0.25);
 
     --transition-small: all .3s ease;
 }
@@ -30,7 +45,25 @@ html {
 body {
     font-family: 'Josefin Sans', sans-serif;
     color: var(--primary-font-color);
+    background: var(--bg-gradient);
+    background-attachment: fixed;
     overflow-y: hidden;
+    position: relative;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 10% 20%, rgba(255, 214, 224, 0.4) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(247, 198, 209, 0.35) 0%, transparent 40%),
+        radial-gradient(circle at 50% 50%, rgba(255, 240, 245, 0.5) 0%, transparent 60%);
+    pointer-events: none;
+    z-index: -1;
 }
 
 body.active {

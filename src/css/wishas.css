@@ -2,7 +2,6 @@
     width: 100%;
     min-height: 100vh;
     padding: 4rem 8rem;
-    background-color: var(--bg-color);
     position: relative;
     text-align: center;
 }
@@ -25,9 +24,13 @@
 .wishas div:nth-of-type(1) > div figure {
     width: 24rem;
     text-align: center;
-    border-radius: 15px;
-    padding: 1rem 0;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1), 0 -1px 1px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    padding: 1.5rem 1rem;
+    background: var(--bg-card);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: var(--border-luxury);
+    box-shadow: var(--shadow-luxury);
 }
 
 .wishas div:nth-of-type(1) > div figure img {
