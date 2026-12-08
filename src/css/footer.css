@@ -23,7 +23,7 @@ footer > div {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border-top: 1px solid #000;
+    border-top: var(--border-luxury);
     margin-top: 1rem;
     padding-top: 0.6rem;
 }
