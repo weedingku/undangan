@@ -92,7 +92,7 @@ export const data = {
     audio: './src/assets/audio/wedding.mp3',
 
     // api: 'https://script.google.com/macros/s/AKfycbyydz6N4p2VWUG8zsXeURv6ap9RP8a4eC3x6N3x6qTDjMVr1cIBz9S0NsHw2rWvBOSXGg/exec',
-    api: 'https://script.google.com/macros/s/AKfycbw6ec7okcISGgvM8WJ0wVyu1Po8vvkts8LuO8MuQojinHFHpKcCJp8Pgx9DB9c5ImjE/exec',
+    api: 'https://script.google.com/macros/s/AKfycbzauq_tmMZ_QiVVbxIIzgsY900TutgyVE2ZeZ6D3Er15zAETDGCMxjtcg750mQX0o7c/exec',
     navbar: [
         {
             id: 1,
