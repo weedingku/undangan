@@ -16,5 +16,5 @@ document.addEventListener('DOMContentLoaded', () => {
     bride()
     time();
     galeri();
-    wishas();
+    // wishas();
 });
