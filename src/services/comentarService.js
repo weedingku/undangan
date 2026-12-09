@@ -1,16 +1,22 @@
-import {data} from "../assets/data/data.js";
+import { data } from "../assets/data/data.js";
 
 export const comentarService = {
     getComentar: async function () {
         try {
-            const response = await fetch(data.api);
+            const response = await fetch(data.api, {
+                mode: 'no-cors',
+                method: 'GET',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+            });
             return await response.json();
         } catch (error) {
-            return {error: error && error.message};
+            return { error: error && error.message };
         }
     },
 
-    addComentar: async function ({id, name, status, message, date, color}) {
+    addComentar: async function ({ id, name, status, message, date, color }) {
         const comentar = {
             id: id,
             name: name,
@@ -34,7 +40,7 @@ export const comentarService = {
 
         } catch (error) {
             console.error('Post error:', error);
-            return {error: error.message};
+            return { error: error.message };
         }
     },
 };
