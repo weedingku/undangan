@@ -3,17 +3,19 @@ export const data = {
         L: {
             id: 1,
             name: 'Nur Afianto',
+            nic: 'Afi',
             child: 'Putra',
-            father: 'Bapak Sutiman',
-            mother: 'Ibu Mutik Anah',
+            father: 'Sutiman',
+            mother: 'Mutik Anah',
             image: './src/assets/images/cowo.png'
         },
         P: {
             id: 2,
             name: 'Rizkah',
+            nic: 'Rizkah',
             child: 'Putri',
-            father: 'Bapak Sobari B Azhari',
-            mother: 'Ibu Siti Aminah',
+            father: 'Sobari B Azhari',
+            mother: 'Siti Aminah',
             image: './src/assets/images/cewe.png'
         },
 
