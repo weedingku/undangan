@@ -3,12 +3,7 @@ import { data } from "../assets/data/data.js";
 export const comentarService = {
     getComentar: async function () {
         try {
-            const response = await fetch(data.api, {
-                method: 'GET',
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-            });
+            const response = await fetch(data.api);
             return await response.json();
         } catch (error) {
             return { error: error && error.message };
