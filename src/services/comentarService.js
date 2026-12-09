@@ -4,8 +4,7 @@ export const comentarService = {
     getComentar: async function () {
         try {
             const response = await fetch(data.api, {
-                mode: 'no-cors',
-                // method: 'GET',
+                method: 'GET',
                 headers: {
                     'Content-Type': 'application/json'
                 },
