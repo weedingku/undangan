@@ -6,8 +6,8 @@ import {
     getCurrentDateTime,
     renderElement
 } from "../utils/helper.js";
-import {data} from "../assets/data/data.js";
-import {comentarService} from "../services/comentarService.js";
+import { data } from "../assets/data/data.js";
+import { comentarService } from "../services/comentarService.js";
 
 export const wishas = () => {
     const wishasContainer = document.querySelector('.wishas');
@@ -82,7 +82,7 @@ export const wishas = () => {
 
         try {
             const response = await comentarService.getComentar();
-            const {comentar} = response;
+            const { comentar } = response;
 
             lengthComentar = comentar.length;
             comentar.reverse();
@@ -144,7 +144,7 @@ export const wishas = () => {
 
         try {
             const response = await comentarService.getComentar();
-            const {comentar} = response;
+            const { comentar } = response;
 
             comentar.reverse();
 
@@ -177,5 +177,5 @@ export const wishas = () => {
     });
 
     initialComentar().then();
-    initialBank();
+    // initialBank();
 };
