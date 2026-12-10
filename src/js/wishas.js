@@ -12,7 +12,8 @@ import { comentarService } from "../services/comentarService.js";
 export const wishas = () => {
     const wishasContainer = document.querySelector('.wishas');
     const [_, form] = wishasContainer.children[2].children;
-    const [peopleComentar, ___, containerComentar] = wishasContainer.children[3].children;
+    const containerComentar = wishasContainer.querySelector('ul[aria-label="list comentar"]');
+    const peopleComentar = containerComentar.parentElement.querySelector('p');
     const buttonForm = form.children[6];
     const pageNumber = wishasContainer.querySelector('.page-number');
     const [prevButton, nextButton] = wishasContainer.querySelectorAll('.button-grup button');
@@ -177,5 +178,5 @@ export const wishas = () => {
     });
 
     initialComentar().then();
-    // initialBank();
+    initialBank();
 };

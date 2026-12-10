@@ -130,5 +130,5 @@
 }
 
 .hadist svg:nth-of-type(2){
-    bottom: -15rem;
+    top: calc(100% - 1px);
 }
